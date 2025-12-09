@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home - Expense Tracker</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Authentication script (login/signup protection) -->
+  <script src="auth.js"></script>
+
+  <!-- Expense Tracker logic -->
+  <script src="script.js"></script>
+
+</head>
+
+<!-- IMPORTANT: Protect home page -->
+<body onload="checkLogin()">
+
+<!-- HEADER SECTION -->
+<header class="admin-header">
+  <div class="logo">Expense Tracker</div>
+
+  <nav class="admin-nav">
+    <a href="#" onclick="logout()">Logout</a>
+  </nav>
+</header>
+
+<!-- MAIN EXPENSE TRACKER UI -->
+<h1>Expense Tracker</h1>
+
+<div class="container">
+
+  <!-- NAME INPUT -->
+  <input id="name" type="text" placeholder="Expense Name">
+
+  <!-- AMOUNT INPUT -->
+  <input id="amount" type="number" placeholder="Amount">
+
+  <!-- CATEGORY DROPDOWN -->
+  <select id="category">
+    <option value="Study">Study</option>
+    <option value="Food">Food</option>
+    <option value="Hygiene Expense">Hygiene Expense</option>
+    <option value="Travel Cost">Travel Cost</option>
+    <option value="Miscellaneous Expense">Miscellaneous Expense</option>
+    <option value="Other">Other</option>
+  </select>
+
+  <!-- ADD EXPENSE BUTTON -->
+  <button onclick="addExpense()">Add Expense</button>
+
+  <!-- TOTAL EXPENSE SECTION -->
+  <h3>Total: ₹<span id="total">0</span></h3>
+
+  <!-- EXPENSE LIST -->
+  <ul id="list"></ul>
+
+</div>
+
+<footer class="admin-footer">
+  <p>© 2025 Expense Tracker • All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
